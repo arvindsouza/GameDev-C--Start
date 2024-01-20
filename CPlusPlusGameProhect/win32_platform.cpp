@@ -29,7 +29,6 @@ int WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR  lpCmdLine, int 
 	RegisterClass(&windowClass);
 
 	HWND window =  CreateWindow(windowClass.lpszClassName, "First C++ Game", WS_OVERLAPPEDWINDOW | WS_VISIBLE, CW_USEDEFAULT, CW_USEDEFAULT, 1280, 720, 0, 0, hInstance, 0);
-	
 	while (running) {
 		MSG message;
 		while (PeekMessage(&message, window, 0, 0, PM_REMOVE))
